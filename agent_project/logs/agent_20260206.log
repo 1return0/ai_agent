@@ -1,0 +1,163 @@
+2026-02-06 13:17:03,188 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-02-06 13:17:03,189 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 在我当前位置的天气下，机器人如何保养
+2026-02-06 13:17:08,795 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-02-06 13:17:08,795 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-02-06 13:17:08,796 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-02-06 13:17:08,831 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-02-06 13:17:08,832 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 深圳
+2026-02-06 13:17:12,703 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-02-06 13:17:12,703 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': '深圳'}
+2026-02-06 13:17:12,705 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-02-06 13:17:13,241 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-02-06 13:17:13,241 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 城市深圳天气为晴天，气温26摄氏度，空气湿度50%，南风1级，AQI21，最近6小时降雨概率极低
+2026-02-06 13:17:19,494 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-02-06 13:17:19,495 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人在晴天干燥环境中的保养方法'}
+2026-02-06 13:17:22,346 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-02-06 13:17:22,675 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-02-06 13:17:22,675 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 参考资料中未提及扫地机器人在晴天干燥环境中的具体保养方法。
+2026-02-06 13:17:26,796 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-02-06 13:17:26,796 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人日常保养维护方法'}
+2026-02-06 13:17:30,247 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-02-06 13:17:31,024 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-02-06 13:17:31,025 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 定期清理滚刷和边刷上的缠绕物，清空尘盒并清洗滤网，检查并清理传感器和充电触点，避免在潮湿或有大量液体的地面上使用，长时间不用时应断电存放。
+2026-02-06 14:32:07,872 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-02-06 14:32:07,873 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 你是谁
+2026-02-06 14:32:24,765 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-02-06 14:32:24,767 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 生成我的用户报告
+2026-02-06 14:32:27,724 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_id
+2026-02-06 14:32:27,724 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-02-06 14:32:27,725 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_id调用成功
+2026-02-06 14:32:27,780 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-02-06 14:32:27,781 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 1001
+2026-02-06 14:32:32,379 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-02-06 14:32:32,379 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-02-06 14:32:32,380 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-02-06 14:32:32,467 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-02-06 14:32:32,468 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 2025-07
+2026-02-06 14:32:37,395 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fill_context_for_report
+2026-02-06 14:32:37,395 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-02-06 14:32:37,396 - agent - INFO - middleware.py:24 - [tool monitor]工具fill_context_for_report调用成功
+2026-02-06 14:32:37,694 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-02-06 14:32:37,695 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-02-06 14:32:43,962 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fetch_external_data
+2026-02-06 14:32:43,963 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'user_id': '1001', 'month': '2025-07'}
+2026-02-06 14:32:43,965 - agent - INFO - middleware.py:24 - [tool monitor]工具fetch_external_data调用成功
+2026-02-06 14:32:45,426 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-02-06 14:32:45,427 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | {"特征": "65㎡公寓 | 单身 | 木地板", "效率": "覆盖率:84%\\n日均清扫:44㎡\\n漏扫区域:沙发底部+床底", "耗材": "主刷寿命:剩余55天\\nHEPA滤网:剩余35%", "对比": "优于62%同面积用户（清洁频率略降）"}
+2026-02-06 14:32:48,551 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-02-06 14:32:48,551 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人主刷和HEPA滤网维护保养建议'}
+2026-02-06 14:32:52,117 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-02-06 14:32:52,952 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有11条消息。
+2026-02-06 14:32:52,952 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 主刷应定期清理缠绕的毛发和杂物，建议每月检查并清洁一次；HEPA滤网需每1-3个月更换或清洁（视使用频率和环境而定），若为不可水洗型则仅可更换，不可水洗。
+2026-02-06 14:32:55,966 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-02-06 14:32:55,966 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '扫地机器人无法清扫沙发底部和床底的解决方案'}
+2026-02-06 14:32:59,703 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-02-06 14:33:00,586 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有13条消息。
+2026-02-06 14:33:00,587 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 降低扫地机器人机身高度以适应低矮空间；选择超薄机型（高度通常低于10厘米）；确保底部传感器和滚刷无遮挡；定期清理底部毛发缠绕；使用带下视悬崖传感器的型号防止卡困。
+2026-02-06 16:04:45,581 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-02-06 16:04:45,582 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我用安卓手机，预算1000左右，主要跑步和通勤看通知，推荐怎么选？
+2026-02-06 16:04:48,386 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-02-06 16:04:48,386 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '安卓手机 1000元预算 跑步 通知 智能手表选购指南'}
+2026-02-06 16:04:53,522 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-02-06 16:04:55,173 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-02-06 16:04:55,173 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 在1000元预算内，可选择支持安卓手机、具备跑步监测和通知提醒功能的智能手表。优先考虑国产品牌如华为、小米、Amazfit等入门机型，确保具备基础运动追踪（如GPS或手机GPS辅助）、心率监测、消息通知（来电、短信、App提醒）及良好的续航能力。购买前需确认与安卓系统的兼容性及具体功能是否满足需求。
+2026-02-06 16:05:27,662 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-02-06 16:05:27,663 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 生成我的手表使用情况报告
+2026-02-06 16:05:30,989 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_id
+2026-02-06 16:05:30,990 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-02-06 16:05:30,990 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_id调用成功
+2026-02-06 16:05:31,046 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-02-06 16:05:31,046 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 1004
+2026-02-06 16:05:34,790 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-02-06 16:05:34,791 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-02-06 16:05:34,792 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-02-06 16:05:34,879 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-02-06 16:05:34,879 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 2025-05
+2026-02-06 16:05:38,525 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fill_context_for_report
+2026-02-06 16:05:38,525 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-02-06 16:05:38,526 - agent - INFO - middleware.py:24 - [tool monitor]工具fill_context_for_report调用成功
+2026-02-06 16:05:38,823 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-02-06 16:05:38,824 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-02-06 16:05:43,717 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fetch_external_data
+2026-02-06 16:05:43,717 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'user_id': '1004', 'month': '2025-05'}
+2026-02-06 16:05:43,726 - agent - INFO - middleware.py:24 - [tool monitor]工具fetch_external_data调用成功
+2026-02-06 16:05:46,753 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-02-06 16:05:46,753 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | {"特征": "18岁女 | iOS | 通勤 | 机型:PulseFit 3 eSIM | 手腕围:17.5cm", "健康与运动": "静息心率:74bpm\\n日均步数:12667\\n睡眠时长:7.4h\\n血氧(夜间均值):94%\\n久坐提醒:已开启(命中率高)", "续航与耗材": "电池健康:99%\\n预计续航:2.5天\\nAOD:关闭 | GPS:中频\\n快充:不支持/未开启\\neSIM:已开通\\n表带:金属(划痕轻微)\\n屏幕:无划痕", "对比": "建议升级：校准指南针并优先开阔地起跑以提升GPS稳定性"}
+2026-02-06 16:05:52,009 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-02-06 16:05:52,011 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '智能手表GPS稳定性提升方法'}
+2026-02-06 16:05:55,258 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-02-06 16:05:56,439 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有11条消息。
+2026-02-06 16:05:56,439 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 提升智能手表GPS稳定性的方法包括：优化天线设计以增强信号接收能力，采用多卫星系统（如GPS、GLONASS、Galileo等）融合定位，改进软件算法以减少信号漂移和提高定位精度，以及通过固件更新持续优化定位性能。
+2026-02-06 16:05:58,296 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-02-06 16:05:58,296 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '智能手表续航优化建议'}
+2026-02-06 16:06:01,275 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-02-06 16:06:01,884 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有13条消息。
+2026-02-06 16:06:01,885 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 降低屏幕亮度、关闭非必要通知、禁用常亮显示、减少GPS和心率监测频率、启用省电模式可有效延长智能手表续航。
+2026-02-06 16:06:05,063 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-02-06 16:06:05,063 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '智能手表健康监测准确性提升方法'}
+2026-02-06 16:06:12,532 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-02-06 16:06:14,128 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有15条消息。
+2026-02-06 16:06:14,129 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 提升智能手表健康监测准确性的方法包括：采用多传感器融合技术以综合分析生理数据；优化算法模型，如引入深度学习提升信号处理精度；增加校准机制，例如通过用户手动输入或与医疗设备比对进行定期校正；改进硬件设计，如提升光电传感器的采样率和稳定性；以及结合个体化参数（如年龄、体重、运动习惯）进行数据适配。
+2026-02-06 16:14:10,747 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-02-06 16:14:10,747 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 生成我的个人报告
+2026-02-06 16:14:14,001 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_id
+2026-02-06 16:14:14,001 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-02-06 16:14:14,004 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_id调用成功
+2026-02-06 16:14:14,066 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-02-06 16:14:14,068 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 1001
+2026-02-06 16:14:18,738 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_current_month
+2026-02-06 16:14:18,738 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-02-06 16:14:18,739 - agent - INFO - middleware.py:24 - [tool monitor]工具get_current_month调用成功
+2026-02-06 16:14:18,831 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-02-06 16:14:18,831 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 2025-09
+2026-02-06 16:14:26,085 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fill_context_for_report
+2026-02-06 16:14:26,086 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-02-06 16:14:26,087 - agent - INFO - middleware.py:24 - [tool monitor]工具fill_context_for_report调用成功
+2026-02-06 16:14:26,384 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有7条消息。
+2026-02-06 16:14:26,385 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | fill_context_for_report已调用
+2026-02-06 16:14:30,374 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：fetch_external_data
+2026-02-06 16:14:30,374 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'user_id': '1001', 'month': '2025-09'}
+2026-02-06 16:14:30,376 - agent - INFO - middleware.py:24 - [tool monitor]工具fetch_external_data调用成功
+2026-02-06 16:14:33,402 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有9条消息。
+2026-02-06 16:14:33,403 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | {"特征": "58岁男 | Android | 游泳 | 机型:PulseFit 3 eSIM | 手腕围:16cm", "健康与运动": "静息心率:71bpm\\n日均步数:10408\\n睡眠时长:5.7h\\n血氧(夜间均值):98%\\n异常心率提醒:0次/月", "续航与耗材": "电池健康:94%\\n预计续航:1.5天\\nAOD:开启 | GPS:低频\\n快充:不支持/未开启\\neSIM:不支持/未开通\\n表带:皮革(需保养)\\n贴膜:已更换(本月)", "对比": "运动数据更完整：训练记录连续、缺失少"}
+2026-02-06 16:14:36,640 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-02-06 16:14:36,641 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '皮革表带保养方法'}
+2026-02-06 16:14:39,536 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-02-06 16:14:40,056 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有11条消息。
+2026-02-06 16:14:40,057 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 避免接触水、汗液和化学品；定期用干软布擦拭；存放于干燥阴凉处；可使用专用皮革护理油适量保养。
+2026-02-06 16:14:43,289 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-02-06 16:14:43,289 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '提升智能手表续航的方法'}
+2026-02-06 16:14:46,346 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-02-06 16:14:46,839 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有13条消息。
+2026-02-06 16:14:46,839 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 降低屏幕亮度、关闭非必要通知、禁用常亮显示、减少GPS和心率监测使用频率、开启省电模式。
+2026-02-06 16:14:48,694 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：rag_summarize
+2026-02-06 16:14:48,694 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'query': '改善睡眠监测准确性'}
+2026-02-06 16:14:51,630 - agent - INFO - middleware.py:24 - [tool monitor]工具rag_summarize调用成功
+2026-02-06 16:14:52,254 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有15条消息。
+2026-02-06 16:14:52,254 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 改善睡眠监测准确性可通过优化传感器精度、融合多模态数据（如心率、体动、呼吸信号）以及采用更先进的算法模型来实现。
+2026-02-06 16:38:57,235 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-02-06 16:38:57,236 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我所在的城市在哪
+2026-02-06 16:39:00,758 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-02-06 16:39:00,758 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-02-06 16:39:05,884 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-02-06 16:39:05,918 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-02-06 16:39:05,918 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 未知
+2026-02-06 16:40:44,681 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-02-06 16:40:44,681 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我所在的城市是什么
+2026-02-06 16:40:47,853 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-02-06 16:40:47,854 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-02-06 16:40:50,365 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-02-06 16:40:50,444 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-02-06 16:40:50,444 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | Fuzhou
+2026-02-06 16:41:37,085 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有1条消息。
+2026-02-06 16:41:37,085 - agent - DEBUG - middleware.py:42 - [log_before_model]HumanMessage | 我所在城市今天天气如何
+2026-02-06 16:41:41,813 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_user_location
+2026-02-06 16:41:41,813 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{}
+2026-02-06 16:41:44,620 - agent - INFO - middleware.py:24 - [tool monitor]工具get_user_location调用成功
+2026-02-06 16:41:44,697 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有3条消息。
+2026-02-06 16:41:44,698 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | Fuzhou
+2026-02-06 16:41:48,153 - agent - INFO - middleware.py:19 - [tool monitor]执行工具：get_weather
+2026-02-06 16:41:48,155 - agent - INFO - middleware.py:20 - [tool monitor]传入参数：{'city': 'Fuzhou'}
+2026-02-06 16:41:51,026 - agent - INFO - middleware.py:24 - [tool monitor]工具get_weather调用成功
+2026-02-06 16:41:51,433 - agent - INFO - middleware.py:40 - [log_before_model]即将调用模型，带有5条消息。
+2026-02-06 16:41:51,434 - agent - DEBUG - middleware.py:42 - [log_before_model]ToolMessage | 城市福州市实时天气：多云，气温13.8℃，风速8.3km/h，风向88°
